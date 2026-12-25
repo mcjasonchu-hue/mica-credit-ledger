@@ -1,0 +1,7 @@
+# Real ledgers contain private balances — never commit them.
+.credit-ledger.json
+*.credit-ledger.json
+ledger.json
+ledger.md
+__pycache__/
+*.pyc
